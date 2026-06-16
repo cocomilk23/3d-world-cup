@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061326"/>
+      <stop offset="0.45" stop-color="#092445"/>
+      <stop offset="1" stop-color="#03101f"/>
+    </linearGradient>
+    <radialGradient id="light" cx="48%" cy="38%" r="64%">
+      <stop offset="0" stop-color="#12396a" stop-opacity="0.72"/>
+      <stop offset="0.58" stop-color="#0a2442" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#020916" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M128 0H0V128" fill="none" stroke="#9dc8ff" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="2048" height="1024" fill="url(#ocean)"/>
+  <rect width="2048" height="1024" fill="url(#light)"/>
+  <rect width="2048" height="1024" fill="url(#grid)" opacity="0.72"/>
+  <path d="M0 210C250 160 420 260 650 220C920 174 1080 66 1324 114C1578 164 1718 302 2048 250V0H0Z" fill="#174879" opacity="0.16"/>
+  <path d="M0 794C290 742 514 858 774 822C1018 788 1164 650 1422 690C1664 728 1814 872 2048 836V1024H0Z" fill="#0f355f" opacity="0.28"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "世界杯 3D 地球 Demo",
+  "entry": "world-cup-3d-globe-demo.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "primary": true,
+  "createdAt": "2026-06-16T06:22:18.249Z",
+  "updatedAt": "2026-06-16T06:22:18.256Z",
+  "metadata": {
+    "identifier": "world-cup-3d-globe-demo",
+    "artifactType": "text/html",
+    "inferred": false
+  }
+}

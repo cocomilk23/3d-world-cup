@@ -1,0 +1,43 @@
+{
+  "kind": "critique-panel",
+  "workflow": "imagegen-frontend-web",
+  "score": 4,
+  "assetDirection": {
+    "missingAsset": "一张横向世界杯夜场 hero 背景图",
+    "targetFile": "public/textures/world-cup-stadium-bg.png",
+    "sectionCount": 1,
+    "section": "Hero background",
+    "reason": "当前页面只有一个沉浸式 WebGL 主屏，最缺的是能承托 3D 地球的赛事空间背景，而不是更多 CSS 圈线、icon 或社媒物料。"
+  },
+  "axes": {
+    "clarity": {
+      "score": 4,
+      "notes": "移除了语义不清的雷达圈、椭圆轨道圈、小足球和飞线，背景语义改为世界杯夜场与球场空间。"
+    },
+    "hierarchy": {
+      "score": 4,
+      "notes": "3D 地球继续作为主体，背景只提供空间和光影，HUD 保持在边缘。"
+    },
+    "typography": {
+      "score": 4,
+      "notes": "修复 App 与 InfoPanel 的中文文案，避免乱码破坏设计质感。"
+    },
+    "motion": {
+      "score": 4,
+      "notes": "删掉廉价足球飞线，保留慢速灯带、草坪基底和空气层漂移，动画集中在 transform/opacity。"
+    },
+    "brand": {
+      "score": 4,
+      "notes": "深海蓝、草坪青绿与克制金色更贴近世界杯夜场，不再依赖解释不清的科技圈。"
+    }
+  },
+  "verification": {
+    "build": "npm run build passed in Open Design workspace",
+    "staticChecks": [
+      "旧背景类名 stage-radar / football-trails / match-ribbons / pitch-lines 已从 App 和主体 CSS 移除",
+      "globe-viewport / globe-shell 未添加 transform，避免再次造成鼠标拾取偏移",
+      "视觉资产 prompt 与文件计划已写入 visual-asset-plan.md"
+    ],
+    "browser": "内置浏览器当前不可用，本轮未完成截图验证"
+  }
+}
